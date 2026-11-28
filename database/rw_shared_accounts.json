@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T16:39:10.702586Z",
+  "updatedAt": "2026-11-28T19:20:58.612774Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -9785,17 +9785,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://10.0.0.198:8765",
+      "lanUrl": "http://192.168.43.201:8765",
       "lanUrls": [
-        "http://10.0.0.198:8765"
+        "http://192.168.43.201:8765"
       ],
       "executorUrls": [
-        "https://mill-toner-estates-lightbox.trycloudflare.com",
-        "http://10.0.0.198:8765"
+        "http://192.168.43.201:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-11-28T16:39:10.702586Z",
+      "updatedAt": "2026-11-28T19:20:58.612774Z",
       "publicUrl": "https://mill-toner-estates-lightbox.trycloudflare.com",
       "executorUrl": "https://mill-toner-estates-lightbox.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
