@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T19:20:58.612774Z",
+  "updatedAt": "2026-11-28T19:21:04.135873Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -9790,16 +9790,17 @@
         "http://192.168.43.201:8765"
       ],
       "executorUrls": [
+        "https://plc-extras-population-walter.trycloudflare.com",
         "http://192.168.43.201:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-11-28T19:20:58.612774Z",
-      "publicUrl": "https://mill-toner-estates-lightbox.trycloudflare.com",
-      "executorUrl": "https://mill-toner-estates-lightbox.trycloudflare.com",
+      "updatedAt": "2026-11-28T19:21:04.135873Z",
+      "publicUrl": "https://plc-extras-population-walter.trycloudflare.com",
+      "executorUrl": "https://plc-extras-population-walter.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-11-28T16:39:09.951030Z"
+      "lastSeenAt": "2026-11-28T19:21:02.929192Z"
     }
   },
   "premiumEntitlements": {
