@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T23:08:55.557051Z",
+  "updatedAt": "2026-11-28T23:09:16.786814Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -9790,16 +9790,17 @@
         "http://192.168.0.172:8765"
       ],
       "executorUrls": [
+        "https://boost-ratio-marvel-bill.trycloudflare.com",
         "http://192.168.0.172:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-11-28T23:08:55.557051Z",
-      "publicUrl": "https://seekers-democrats-debug-paintings.trycloudflare.com",
-      "executorUrl": "https://seekers-democrats-debug-paintings.trycloudflare.com",
+      "updatedAt": "2026-11-28T23:09:16.786814Z",
+      "publicUrl": "https://boost-ratio-marvel-bill.trycloudflare.com",
+      "executorUrl": "https://boost-ratio-marvel-bill.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-11-28T19:36:09.719315Z"
+      "lastSeenAt": "2026-11-28T23:09:15.915377Z"
     }
   },
   "premiumEntitlements": {
