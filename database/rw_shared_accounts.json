@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T19:36:06.206883Z",
+  "updatedAt": "2026-11-28T19:36:11.262205Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -9790,16 +9790,17 @@
         "http://192.168.43.201:8765"
       ],
       "executorUrls": [
+        "https://seekers-democrats-debug-paintings.trycloudflare.com",
         "http://192.168.43.201:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-11-28T19:36:06.206883Z",
-      "publicUrl": "https://burke-brian-proposition-within.trycloudflare.com",
-      "executorUrl": "https://burke-brian-proposition-within.trycloudflare.com",
+      "updatedAt": "2026-11-28T19:36:11.262205Z",
+      "publicUrl": "https://seekers-democrats-debug-paintings.trycloudflare.com",
+      "executorUrl": "https://seekers-democrats-debug-paintings.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-11-28T19:34:06.523095Z"
+      "lastSeenAt": "2026-11-28T19:36:09.719315Z"
     }
   },
   "premiumEntitlements": {
