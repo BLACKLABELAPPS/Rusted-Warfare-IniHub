@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T08:03:21.553600Z",
+  "updatedAt": "2026-11-29T18:09:38.072736Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3342,6 +3342,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-11-28T13:03:18.792216Z",
       "updatedAt": "2026-11-28T13:03:18.792246Z"
+    },
+    "uzi9877": {
+      "username": "Uzi9877",
+      "usernameLower": "uzi9877",
+      "passwordSalt": "OvnTAGp-nC_l0PtwCDFm56QWc4bOUiDE",
+      "passwordHash": "5fab95b1b663bf8a448ea248f1deda8e15a6ba6dbc0bf8d42d3b02293e755db6",
+      "avatarCode": "B136-T49-W33-R37-L4-N13-U27-X39-F12-C0",
+      "collectionId": "",
+      "collectionTitle": "Uzi9877",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-11-29T18:09:38.072667Z",
+      "updatedAt": "2026-11-29T18:09:38.072679Z"
     }
   },
   "posts": [],
@@ -9697,6 +9710,17 @@
       "username": "sukma",
       "avatar_code": "B46-T45-W21-R1-L4-N13-U9-X43-F54-C0",
       "joined_at": "2026-11-28T13:03:18.792216Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "uzi9877": {
+      "username": "Uzi9877",
+      "avatar_code": "B136-T49-W33-R37-L4-N13-U27-X39-F12-C0",
+      "joined_at": "2026-11-29T18:09:38.072667Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
