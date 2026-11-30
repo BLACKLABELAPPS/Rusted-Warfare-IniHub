@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T18:29:45.181674Z",
+  "updatedAt": "2026-11-30T06:47:53.267522Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3355,6 +3355,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-11-29T18:09:38.072667Z",
       "updatedAt": "2026-11-29T18:09:38.072679Z"
+    },
+    "evilkarre": {
+      "username": "evilkarre",
+      "usernameLower": "evilkarre",
+      "passwordSalt": "IHJd_aD0P10P7hF8jpaCN5Mwe7aonG15",
+      "passwordHash": "3ae86a1f0cf9e9908439d48ebaa7d122a3f845010764403a02b91a8dace05428",
+      "avatarCode": "B868-T1-W1-R9-L1-N29-U35-X7-F92-C0",
+      "collectionId": "",
+      "collectionTitle": "evilkarre",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-11-30T06:47:53.267472Z",
+      "updatedAt": "2026-11-30T06:47:53.267478Z"
     }
   },
   "posts": [],
@@ -9721,6 +9734,17 @@
       "username": "Uzi9877",
       "avatar_code": "B136-T49-W33-R37-L4-N13-U27-X39-F12-C0",
       "joined_at": "2026-11-29T18:09:38.072667Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "evilkarre": {
+      "username": "evilkarre",
+      "avatar_code": "B868-T1-W1-R9-L1-N29-U35-X7-F92-C0",
+      "joined_at": "2026-11-30T06:47:53.267472Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
