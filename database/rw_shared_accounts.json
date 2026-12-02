@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T06:35:32.903200Z",
+  "updatedAt": "2026-12-02T22:43:42.496588Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3394,6 +3394,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-02T06:35:32.902870Z",
       "updatedAt": "2026-12-02T06:35:32.902896Z"
+    },
+    "rr44": {
+      "username": "rr44",
+      "usernameLower": "rr44",
+      "passwordSalt": "3B9SjO9bmmev0eQYPMglLEUjsPzZn-QE",
+      "passwordHash": "90c1b251911a4fb5841d6c410131c69b8308ed52cd047ce076bdc836a6d36841",
+      "avatarCode": "B891-T34-W26-R8-L2-N12-U20-X6-F35-C0",
+      "collectionId": "",
+      "collectionTitle": "rr44",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-02T22:43:42.496051Z",
+      "updatedAt": "2026-12-02T22:43:42.496098Z"
     }
   },
   "posts": [],
@@ -9793,6 +9806,17 @@
       "username": "yoshua",
       "avatar_code": "B806-T9-W49-R33-L4-N9-U23-X7-F86-C0",
       "joined_at": "2026-12-02T06:35:32.902870Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "rr44": {
+      "username": "rr44",
+      "avatar_code": "B891-T34-W26-R8-L2-N12-U20-X6-F35-C0",
+      "joined_at": "2026-12-02T22:43:42.496051Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
