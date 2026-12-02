@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T06:47:53.267522Z",
+  "updatedAt": "2026-12-02T01:38:02.692176Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3368,6 +3368,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-11-30T06:47:53.267472Z",
       "updatedAt": "2026-11-30T06:47:53.267478Z"
+    },
+    "ralfuria": {
+      "username": "RALFURIA",
+      "usernameLower": "ralfuria",
+      "passwordSalt": "FjZ6nsga9JnNVHQ09qikOX11Iz1WpS0w",
+      "passwordHash": "6c29ee827842ea0d35e543e7b2819c43373850eb63adfaf0126fb6a79aa1a72c",
+      "avatarCode": "B833-T6-W48-R32-L4-N0-U18-X16-F9-C0",
+      "collectionId": "",
+      "collectionTitle": "RALFURIA",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-02T01:38:02.692080Z",
+      "updatedAt": "2026-12-02T01:38:02.692093Z"
     }
   },
   "posts": [],
@@ -9745,6 +9758,17 @@
       "username": "evilkarre",
       "avatar_code": "B868-T1-W1-R9-L1-N29-U35-X7-F92-C0",
       "joined_at": "2026-11-30T06:47:53.267472Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "ralfuria": {
+      "username": "RALFURIA",
+      "avatar_code": "B833-T6-W48-R32-L4-N0-U18-X16-F9-C0",
+      "joined_at": "2026-12-02T01:38:02.692080Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
