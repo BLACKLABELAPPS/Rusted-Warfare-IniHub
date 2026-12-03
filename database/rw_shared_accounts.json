@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:12:42.957856Z",
+  "updatedAt": "2026-12-03T15:12:54.891678Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -9911,17 +9911,18 @@
         "http://192.168.8.149:8765"
       ],
       "executorUrls": [
+        "https://essex-street-ciao-cruises.trycloudflare.com",
         "http://26.231.234.17:8765",
         "http://192.168.8.149:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-03T15:12:42.957856Z",
-      "publicUrl": "https://groundwater-swimming-searching-racing.trycloudflare.com",
-      "executorUrl": "https://groundwater-swimming-searching-racing.trycloudflare.com",
+      "updatedAt": "2026-12-03T15:12:54.891678Z",
+      "publicUrl": "https://essex-street-ciao-cruises.trycloudflare.com",
+      "executorUrl": "https://essex-street-ciao-cruises.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-11-29T18:29:44.460047Z"
+      "lastSeenAt": "2026-12-03T15:12:43.675672Z"
     }
   },
   "premiumEntitlements": {
