@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T22:43:42.496588Z",
+  "updatedAt": "2026-12-03T12:06:58.532083Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -9905,17 +9905,18 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://192.168.0.172:8765",
+      "lanUrl": "http://26.231.234.17:8765",
       "lanUrls": [
-        "http://192.168.0.172:8765"
+        "http://26.231.234.17:8765",
+        "http://192.168.8.149:8765"
       ],
       "executorUrls": [
-        "https://groundwater-swimming-searching-racing.trycloudflare.com",
-        "http://192.168.0.172:8765"
+        "http://26.231.234.17:8765",
+        "http://192.168.8.149:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-11-29T18:29:45.181674Z",
+      "updatedAt": "2026-12-03T12:06:58.532083Z",
       "publicUrl": "https://groundwater-swimming-searching-racing.trycloudflare.com",
       "executorUrl": "https://groundwater-swimming-searching-racing.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
