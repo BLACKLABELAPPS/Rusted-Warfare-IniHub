@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T16:50:51.891544Z",
+  "updatedAt": "2026-12-03T16:51:22.309227Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -6304,6 +6304,19 @@
         "directory": "",
         "zipAndElements": "",
         "urlImage": "https://images.steamusercontent.com/ugc/1665735265132528586/FEB53665C931F7BC6721E526ACE6E69D67A2FF76/",
+        "source": "favorite"
+      }
+    ],
+    "lucifer": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779244094&appid=647960",
+        "title": "Amberglow",
+        "date": "03/12/2026",
+        "time": "21:50:56",
+        "type": "Total Conversion",
+        "directory": "",
+        "zipAndElements": "",
+        "urlImage": "https://images.steamusercontent.com/ugc/11740451237119438985/09C0576CD55B302EBF48AA329AD402F0FE73C7D4/",
         "source": "favorite"
       }
     ]
