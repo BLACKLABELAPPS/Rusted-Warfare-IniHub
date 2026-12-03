@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T16:52:19.753761Z",
+  "updatedAt": "2026-12-03T21:52:23.131435Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -9966,19 +9966,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.231.234.17:8765",
+      "lanUrl": "http://192.168.1.183:8765",
       "lanUrls": [
-        "http://26.231.234.17:8765",
-        "http://192.168.8.149:8765"
+        "http://192.168.1.183:8765"
       ],
       "executorUrls": [
-        "https://essex-street-ciao-cruises.trycloudflare.com",
-        "http://26.231.234.17:8765",
-        "http://192.168.8.149:8765"
+        "http://192.168.1.183:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-03T15:12:54.891678Z",
+      "updatedAt": "2026-12-03T21:52:23.131435Z",
       "publicUrl": "https://essex-street-ciao-cruises.trycloudflare.com",
       "executorUrl": "https://essex-street-ciao-cruises.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
