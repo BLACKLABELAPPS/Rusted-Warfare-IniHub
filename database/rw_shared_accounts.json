@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T15:12:54.891678Z",
+  "updatedAt": "2026-12-03T16:48:26.864009Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3407,6 +3407,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-02T22:43:42.496051Z",
       "updatedAt": "2026-12-02T22:43:42.496098Z"
+    },
+    "lucifer": {
+      "username": "Lucifer",
+      "usernameLower": "lucifer",
+      "passwordSalt": "LGfWsNMGVgxdCGNbORJr42g59dhehvnN",
+      "passwordHash": "631879feecfee0357a5399a350db4f6c01943384424bbca11a642610d307da64",
+      "avatarCode": "B497-T20-W16-R34-L1-N42-U40-X8-F73-C0",
+      "collectionId": "",
+      "collectionTitle": "Lucifer",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-03T16:48:26.863732Z",
+      "updatedAt": "2026-12-03T16:48:26.863755Z"
     }
   },
   "posts": [],
@@ -9817,6 +9830,17 @@
       "username": "rr44",
       "avatar_code": "B891-T34-W26-R8-L2-N12-U20-X6-F35-C0",
       "joined_at": "2026-12-02T22:43:42.496051Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "lucifer": {
+      "username": "Lucifer",
+      "avatar_code": "B497-T20-W16-R34-L1-N42-U40-X8-F73-C0",
+      "joined_at": "2026-12-03T16:48:26.863732Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
