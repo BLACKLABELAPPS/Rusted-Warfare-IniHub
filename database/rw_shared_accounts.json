@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T16:51:22.309227Z",
+  "updatedAt": "2026-12-03T16:52:19.753761Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -6308,6 +6308,17 @@
       }
     ],
     "lucifer": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3844156220&appid=647960",
+        "title": "Sword_Mk1",
+        "date": "03/12/2026",
+        "time": "21:52:07",
+        "type": "Total Conversion",
+        "directory": "",
+        "zipAndElements": "",
+        "urlImage": "https://images.steamusercontent.com/ugc/14992873092911690559/38623423EA1E644984EEEAC1838F0BBFA1FFEF13/",
+        "source": "favorite"
+      },
       {
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3779244094&appid=647960",
         "title": "Amberglow",
