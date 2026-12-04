@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T21:52:25.700631Z",
+  "updatedAt": "2026-12-04T04:33:53.683581Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -6328,6 +6328,19 @@
         "directory": "",
         "zipAndElements": "",
         "urlImage": "https://images.steamusercontent.com/ugc/11740451237119438985/09C0576CD55B302EBF48AA329AD402F0FE73C7D4/",
+        "source": "favorite"
+      }
+    ],
+    "yoshua": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1620429423&appid=647960",
+        "title": "Fabricator_Extreme_English_,_German",
+        "date": "03/12/2026",
+        "time": "23:33:46",
+        "type": "Addon",
+        "directory": "",
+        "zipAndElements": "",
+        "urlImage": "https://images.steamusercontent.com/ugc/1845924550928983547/6AA85C7ABD1B92146357FC020FCB46DE74E875B3/",
         "source": "favorite"
       }
     ]
