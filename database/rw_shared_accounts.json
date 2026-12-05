@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:47:37.133356Z",
+  "updatedAt": "2026-12-05T21:47:43.758488Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10044,13 +10044,12 @@
         "http://192.168.0.138:8765"
       ],
       "executorUrls": [
-        "https://holland-limit-rfc-shipped.trycloudflare.com",
         "http://26.109.231.250:8765",
         "http://192.168.0.138:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-05T21:47:37.133356Z",
+      "updatedAt": "2026-12-05T21:47:43.758488Z",
       "publicUrl": "https://holland-limit-rfc-shipped.trycloudflare.com",
       "executorUrl": "https://holland-limit-rfc-shipped.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
