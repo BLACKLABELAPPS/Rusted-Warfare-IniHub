@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:48:22.937485Z",
+  "updatedAt": "2026-12-05T19:49:32.244644Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10044,17 +10044,18 @@
         "http://192.168.0.138:8765"
       ],
       "executorUrls": [
+        "https://api.trycloudflare.com",
         "http://26.109.231.250:8765",
         "http://192.168.0.138:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-05T19:48:22.937485Z",
-      "publicUrl": "https://strings-their-clocks-vcr.trycloudflare.com",
-      "executorUrl": "https://strings-their-clocks-vcr.trycloudflare.com",
+      "updatedAt": "2026-12-05T19:49:32.244644Z",
+      "publicUrl": "https://api.trycloudflare.com",
+      "executorUrl": "https://api.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-03T21:52:25.303468Z"
+      "lastSeenAt": "2026-12-05T19:49:31.598621Z"
     }
   },
   "premiumEntitlements": {
