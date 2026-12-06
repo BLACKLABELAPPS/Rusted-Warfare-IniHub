@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T00:49:49.068343Z",
+  "updatedAt": "2026-12-06T07:04:41.769058Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3459,6 +3459,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-06T00:31:48.984605Z",
       "updatedAt": "2026-12-06T00:31:48.984618Z"
+    },
+    "shinc": {
+      "username": "shinc",
+      "usernameLower": "shinc",
+      "passwordSalt": "VL6VTIzW0i_6ZJYIHsE8Swzm-Pfw-K6x",
+      "passwordHash": "b4254a7068abad1539b8591a9808fb558d097eccb2cb637b17e44668580ef3bb",
+      "avatarCode": "B844-T23-W35-R49-L1-N41-U15-X29-F36-C0",
+      "collectionId": "",
+      "collectionTitle": "shinc",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-06T07:04:41.767459Z",
+      "updatedAt": "2026-12-06T07:04:41.768722Z"
     }
   },
   "posts": [],
@@ -9987,6 +10000,17 @@
       "username": "Ultramarine",
       "avatar_code": "B89-T24-W4-R38-L4-N2-U24-X30-F1-C0",
       "joined_at": "2026-12-06T00:31:48.984605Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "shinc": {
+      "username": "shinc",
+      "avatar_code": "B844-T23-W35-R49-L1-N41-U15-X29-F36-C0",
+      "joined_at": "2026-12-06T07:04:41.767459Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
