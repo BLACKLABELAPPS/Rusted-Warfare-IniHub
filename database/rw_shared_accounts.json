@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T07:04:41.769058Z",
+  "updatedAt": "2026-12-06T22:23:25.404132Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3472,6 +3472,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-06T07:04:41.767459Z",
       "updatedAt": "2026-12-06T07:04:41.768722Z"
+    },
+    "tanki": {
+      "username": "tanki",
+      "usernameLower": "tanki",
+      "passwordSalt": "sx47XqHx-p8aQ30NczVUfcZliDudK7xX",
+      "passwordHash": "849b8df024194865eb4a452571ab953d7c4ed02a428aa928c21c3bdae01bf7c1",
+      "avatarCode": "B938-T31-W37-R3-L4-N35-U43-X23-F62-C0",
+      "collectionId": "",
+      "collectionTitle": "tanki",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-06T22:23:25.403991Z",
+      "updatedAt": "2026-12-06T22:23:25.404003Z"
     }
   },
   "posts": [],
@@ -10011,6 +10024,17 @@
       "username": "shinc",
       "avatar_code": "B844-T23-W35-R49-L1-N41-U15-X29-F36-C0",
       "joined_at": "2026-12-06T07:04:41.767459Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "tanki": {
+      "username": "tanki",
+      "avatar_code": "B938-T31-W37-R3-L4-N35-U43-X23-F62-C0",
+      "joined_at": "2026-12-06T22:23:25.403991Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
