@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T21:47:43.758488Z",
+  "updatedAt": "2026-12-06T00:31:48.984728Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3446,6 +3446,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-06T06:23:25.337529Z",
       "updatedAt": "2026-12-06T06:23:25.337543Z"
+    },
+    "ultramarine": {
+      "username": "Ultramarine",
+      "usernameLower": "ultramarine",
+      "passwordSalt": "FvdIXomEWWiwnoaiPpDBslqc_EoE5pmN",
+      "passwordHash": "3b60ad4abde56f6e25248c93cbff7759939f9a6d72d27c607116a4210d40b950",
+      "avatarCode": "B89-T24-W4-R38-L4-N2-U24-X30-F1-C0",
+      "collectionId": "",
+      "collectionTitle": "Ultramarine",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-06T00:31:48.984605Z",
+      "updatedAt": "2026-12-06T00:31:48.984618Z"
     }
   },
   "posts": [],
@@ -9950,6 +9963,17 @@
       "username": "Vixeless",
       "avatar_code": "B648-T37-W37-R43-L2-N11-U17-X41-F24-C0",
       "joined_at": "2026-12-06T06:23:25.337529Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "ultramarine": {
+      "username": "Ultramarine",
+      "avatar_code": "B89-T24-W4-R38-L4-N2-U24-X30-F1-C0",
+      "joined_at": "2026-12-06T00:31:48.984605Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
