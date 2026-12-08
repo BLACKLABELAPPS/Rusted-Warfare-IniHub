@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T21:31:39.226102Z",
+  "updatedAt": "2026-12-08T21:31:52.420343Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10198,16 +10198,17 @@
         "http://192.168.1.8:8765"
       ],
       "executorUrls": [
+        "https://roles-participating-aluminum-attributes.trycloudflare.com",
         "http://192.168.1.8:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-08T21:31:39.226102Z",
-      "publicUrl": "https://associated-marker-nerve-mouse.trycloudflare.com",
-      "executorUrl": "https://associated-marker-nerve-mouse.trycloudflare.com",
+      "updatedAt": "2026-12-08T21:31:52.420343Z",
+      "publicUrl": "https://roles-participating-aluminum-attributes.trycloudflare.com",
+      "executorUrl": "https://roles-participating-aluminum-attributes.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-08T21:28:30.931278Z"
+      "lastSeenAt": "2026-12-08T21:31:51.536936Z"
     }
   },
   "premiumEntitlements": {
