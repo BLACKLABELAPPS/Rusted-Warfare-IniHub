@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T21:31:52.420343Z",
+  "updatedAt": "2026-12-08T21:45:17.692730Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10198,12 +10198,11 @@
         "http://192.168.1.8:8765"
       ],
       "executorUrls": [
-        "https://roles-participating-aluminum-attributes.trycloudflare.com",
         "http://192.168.1.8:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-08T21:31:52.420343Z",
+      "updatedAt": "2026-12-08T21:45:17.692730Z",
       "publicUrl": "https://roles-participating-aluminum-attributes.trycloudflare.com",
       "executorUrl": "https://roles-participating-aluminum-attributes.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
