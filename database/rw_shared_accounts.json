@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T21:46:14.582960Z",
+  "updatedAt": "2026-12-08T21:46:18.652987Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10198,12 +10198,11 @@
         "http://192.168.1.8:8765"
       ],
       "executorUrls": [
-        "https://lodging-transport-england-significance.trycloudflare.com",
         "http://192.168.1.8:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-08T21:46:14.582960Z",
+      "updatedAt": "2026-12-08T21:46:18.652987Z",
       "publicUrl": "https://lodging-transport-england-significance.trycloudflare.com",
       "executorUrl": "https://lodging-transport-england-significance.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
