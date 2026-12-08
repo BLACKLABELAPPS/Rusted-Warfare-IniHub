@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T20:06:44.197048Z",
+  "updatedAt": "2026-12-08T20:06:49.836186Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10199,17 +10199,18 @@
         "http://10.246.179.38:8765"
       ],
       "executorUrls": [
+        "https://favorite-sought-bernard-orchestra.trycloudflare.com",
         "http://26.231.234.17:8765",
         "http://10.246.179.38:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-08T20:06:44.197048Z",
-      "publicUrl": "https://modems-decided-satisfy-exciting.trycloudflare.com",
-      "executorUrl": "https://modems-decided-satisfy-exciting.trycloudflare.com",
+      "updatedAt": "2026-12-08T20:06:49.836186Z",
+      "publicUrl": "https://favorite-sought-bernard-orchestra.trycloudflare.com",
+      "executorUrl": "https://favorite-sought-bernard-orchestra.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-08T05:02:07.185439Z"
+      "lastSeenAt": "2026-12-08T20:06:45.687808Z"
     }
   },
   "premiumEntitlements": {
