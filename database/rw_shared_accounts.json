@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T20:06:49.836186Z",
+  "updatedAt": "2026-12-08T21:27:45.972419Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10193,19 +10193,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.231.234.17:8765",
+      "lanUrl": "http://192.168.1.8:8765",
       "lanUrls": [
-        "http://26.231.234.17:8765",
-        "http://10.246.179.38:8765"
+        "http://192.168.1.8:8765"
       ],
       "executorUrls": [
-        "https://favorite-sought-bernard-orchestra.trycloudflare.com",
-        "http://26.231.234.17:8765",
-        "http://10.246.179.38:8765"
+        "http://192.168.1.8:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-08T20:06:49.836186Z",
+      "updatedAt": "2026-12-08T21:27:45.972419Z",
       "publicUrl": "https://favorite-sought-bernard-orchestra.trycloudflare.com",
       "executorUrl": "https://favorite-sought-bernard-orchestra.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
