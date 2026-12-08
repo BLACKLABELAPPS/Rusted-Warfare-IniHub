@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T19:02:29.281018Z",
+  "updatedAt": "2026-12-08T05:02:04.938191Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10169,19 +10169,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.109.231.250:8765",
+      "lanUrl": "http://192.168.1.188:8765",
       "lanUrls": [
-        "http://26.109.231.250:8765",
-        "http://192.168.0.138:8765"
+        "http://192.168.1.188:8765"
       ],
       "executorUrls": [
-        "https://greatest-textile-def-planning.trycloudflare.com",
-        "http://26.109.231.250:8765",
-        "http://192.168.0.138:8765"
+        "http://192.168.1.188:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-07T12:39:01.363463Z",
+      "updatedAt": "2026-12-08T05:02:04.938191Z",
       "publicUrl": "https://greatest-textile-def-planning.trycloudflare.com",
       "executorUrl": "https://greatest-textile-def-planning.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
