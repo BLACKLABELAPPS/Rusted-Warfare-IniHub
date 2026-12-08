@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:23:05.053672Z",
+  "updatedAt": "2026-12-08T18:19:13.189483Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3498,6 +3498,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-07T19:02:29.280899Z",
       "updatedAt": "2026-12-07T19:02:29.280907Z"
+    },
+    "zahirou": {
+      "username": "zahirou",
+      "usernameLower": "zahirou",
+      "passwordSalt": "sdOiuhC8ezHvACGh5RkNmBvszoXvuFRw",
+      "passwordHash": "97c69446e98f7deb065e04f95fa9b035e7dc434e74c05c694953f80afa27f7bd",
+      "avatarCode": "B585-T12-W18-R34-L2-N42-U24-X4-F61-C0",
+      "collectionId": "",
+      "collectionTitle": "zahirou",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-08T18:19:13.189316Z",
+      "updatedAt": "2026-12-08T18:19:13.189335Z"
     }
   },
   "posts": [],
@@ -10081,6 +10094,17 @@
       "username": "ardi",
       "avatar_code": "B159-T46-W20-R8-L2-N28-U36-X24-F83-C0",
       "joined_at": "2026-12-07T19:02:29.280899Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "zahirou": {
+      "username": "zahirou",
+      "avatar_code": "B585-T12-W18-R34-L2-N42-U24-X4-F61-C0",
+      "joined_at": "2026-12-08T18:19:13.189316Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
