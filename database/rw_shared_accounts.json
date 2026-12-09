@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T03:13:41.287784Z",
+  "updatedAt": "2026-12-09T03:13:44.892782Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10201,6 +10201,7 @@
         "http://192.168.137.1:8765"
       ],
       "executorUrls": [
+        "https://bits-theorem-maintenance-output.trycloudflare.com",
         "http://26.156.77.172:8765",
         "http://10.130.74.228:8765",
         "http://192.168.5.1:8765",
@@ -10208,12 +10209,12 @@
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-09T03:13:41.287784Z",
-      "publicUrl": "https://lodging-transport-england-significance.trycloudflare.com",
-      "executorUrl": "https://lodging-transport-england-significance.trycloudflare.com",
+      "updatedAt": "2026-12-09T03:13:44.892782Z",
+      "publicUrl": "https://bits-theorem-maintenance-output.trycloudflare.com",
+      "executorUrl": "https://bits-theorem-maintenance-output.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-08T21:46:05.321464Z"
+      "lastSeenAt": "2026-12-09T03:13:44.400248Z"
     }
   },
   "premiumEntitlements": {
