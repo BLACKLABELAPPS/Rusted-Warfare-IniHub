@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T21:46:18.652987Z",
+  "updatedAt": "2026-12-09T03:13:41.287784Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10193,16 +10193,22 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://192.168.1.8:8765",
+      "lanUrl": "http://26.156.77.172:8765",
       "lanUrls": [
-        "http://192.168.1.8:8765"
+        "http://26.156.77.172:8765",
+        "http://10.130.74.228:8765",
+        "http://192.168.5.1:8765",
+        "http://192.168.137.1:8765"
       ],
       "executorUrls": [
-        "http://192.168.1.8:8765"
+        "http://26.156.77.172:8765",
+        "http://10.130.74.228:8765",
+        "http://192.168.5.1:8765",
+        "http://192.168.137.1:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-08T21:46:18.652987Z",
+      "updatedAt": "2026-12-09T03:13:41.287784Z",
       "publicUrl": "https://lodging-transport-england-significance.trycloudflare.com",
       "executorUrl": "https://lodging-transport-england-significance.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
