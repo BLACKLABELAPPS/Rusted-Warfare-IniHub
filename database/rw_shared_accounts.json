@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:09:53.036202Z",
+  "updatedAt": "2026-12-09T17:42:20.446881Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3511,6 +3511,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-08T18:19:13.189316Z",
       "updatedAt": "2026-12-08T18:19:13.189335Z"
+    },
+    "okakk": {
+      "username": "okakk",
+      "usernameLower": "okakk",
+      "passwordSalt": "czWBZLe1sUbdzJ-xSz_XcB06So7rMh0-",
+      "passwordHash": "9097aa88106e9d72cfcb900db07b370e2706233fcb94d42573af961572796364",
+      "avatarCode": "B266-T13-W3-R39-L2-N17-U23-X13-F18-C0",
+      "collectionId": "",
+      "collectionTitle": "okakk",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-09T17:42:20.446795Z",
+      "updatedAt": "2026-12-09T17:42:20.446807Z"
     }
   },
   "posts": [],
@@ -10105,6 +10118,17 @@
       "username": "zahirou",
       "avatar_code": "B585-T12-W18-R34-L2-N42-U24-X4-F61-C0",
       "joined_at": "2026-12-08T18:19:13.189316Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "okakk": {
+      "username": "okakk",
+      "avatar_code": "B266-T13-W3-R39-L2-N17-U23-X13-F18-C0",
+      "joined_at": "2026-12-09T17:42:20.446795Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
