@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T07:57:59.878886Z",
+  "updatedAt": "2026-12-09T07:58:12.959287Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10198,16 +10198,17 @@
         "http://192.168.1.29:8765"
       ],
       "executorUrls": [
+        "https://voters-cycles-buddy-diverse.trycloudflare.com",
         "http://192.168.1.29:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-09T07:57:59.878886Z",
-      "publicUrl": "https://bits-theorem-maintenance-output.trycloudflare.com",
-      "executorUrl": "https://bits-theorem-maintenance-output.trycloudflare.com",
+      "updatedAt": "2026-12-09T07:58:12.959287Z",
+      "publicUrl": "https://voters-cycles-buddy-diverse.trycloudflare.com",
+      "executorUrl": "https://voters-cycles-buddy-diverse.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-09T03:13:44.400248Z"
+      "lastSeenAt": "2026-12-09T07:58:11.569949Z"
     }
   },
   "premiumEntitlements": {
