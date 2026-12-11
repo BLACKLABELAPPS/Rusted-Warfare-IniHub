@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T15:09:35.539381Z",
+  "updatedAt": "2026-12-11T21:18:25.936141Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10491,19 +10491,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://192.168.1.33:8765",
+      "lanUrl": "http://192.168.137.194:8765",
       "lanUrls": [
-        "http://192.168.1.33:8765",
-        "http://192.168.1.34:8765"
+        "http://192.168.137.194:8765"
       ],
       "executorUrls": [
-        "https://town-cdna-loops-princess.trycloudflare.com",
-        "http://192.168.1.33:8765",
-        "http://192.168.1.34:8765"
+        "http://192.168.137.194:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-09T11:09:53.036202Z",
+      "updatedAt": "2026-12-11T21:18:25.936141Z",
       "publicUrl": "https://town-cdna-loops-princess.trycloudflare.com",
       "executorUrl": "https://town-cdna-loops-princess.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
