@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T07:32:01.866386Z",
+  "updatedAt": "2026-12-11T08:05:30.841665Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -6495,6 +6495,17 @@
       }
     ],
     "okakk": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3104260133&appid=647960",
+        "title": "C&C_Generals_Units_V.0.3.4b",
+        "date": "11/12/2026",
+        "time": "11:05:18",
+        "type": "Addon",
+        "directory": "",
+        "zipAndElements": "",
+        "urlImage": "https://images.steamusercontent.com/ugc/44574410601559391/924406F5AB3F6013DC960ECB0C2229358A376366/",
+        "source": "favorite"
+      },
       {
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3678958970&appid=647960",
         "title": "kv_6",
