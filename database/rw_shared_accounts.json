@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T07:31:14.065197Z",
+  "updatedAt": "2026-12-11T07:32:01.866386Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -6495,6 +6495,17 @@
       }
     ],
     "okakk": [
+      {
+        "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3678958970&appid=647960",
+        "title": "kv_6",
+        "date": "11/12/2026",
+        "time": "10:31:58",
+        "type": "Addon",
+        "directory": "",
+        "zipAndElements": "",
+        "urlImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/647960/header.jpg?t=1569131908",
+        "source": "favorite"
+      },
       {
         "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1372624729&appid=647960",
         "title": "T_14",
