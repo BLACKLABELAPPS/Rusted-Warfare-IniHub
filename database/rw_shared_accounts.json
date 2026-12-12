@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T20:38:34.439977Z",
+  "updatedAt": "2026-12-12T20:41:33.347743Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10496,12 +10496,11 @@
         "http://192.168.0.141:8765"
       ],
       "executorUrls": [
-        "https://local-refine-hebrew-two.trycloudflare.com",
         "http://192.168.0.141:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-12T20:38:34.439977Z",
+      "updatedAt": "2026-12-12T20:41:33.347743Z",
       "publicUrl": "https://local-refine-hebrew-two.trycloudflare.com",
       "executorUrl": "https://local-refine-hebrew-two.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
