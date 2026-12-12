@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T20:38:28.410829Z",
+  "updatedAt": "2026-12-12T20:38:34.439977Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10496,16 +10496,17 @@
         "http://192.168.0.141:8765"
       ],
       "executorUrls": [
+        "https://local-refine-hebrew-two.trycloudflare.com",
         "http://192.168.0.141:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-12T20:38:28.410829Z",
-      "publicUrl": "https://town-cdna-loops-princess.trycloudflare.com",
-      "executorUrl": "https://town-cdna-loops-princess.trycloudflare.com",
+      "updatedAt": "2026-12-12T20:38:34.439977Z",
+      "publicUrl": "https://local-refine-hebrew-two.trycloudflare.com",
+      "executorUrl": "https://local-refine-hebrew-two.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-09T11:09:50.399542Z"
+      "lastSeenAt": "2026-12-12T20:38:34.038799Z"
     }
   },
   "premiumEntitlements": {
