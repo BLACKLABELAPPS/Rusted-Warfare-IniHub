@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T22:52:43.326053Z",
+  "updatedAt": "2026-12-13T23:10:55.983795Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10496,12 +10496,11 @@
         "http://192.168.0.141:8765"
       ],
       "executorUrls": [
-        "https://connectors-otherwise-cottages-infant.trycloudflare.com",
         "http://192.168.0.141:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-13T22:52:43.326053Z",
+      "updatedAt": "2026-12-13T23:10:55.983795Z",
       "publicUrl": "https://connectors-otherwise-cottages-infant.trycloudflare.com",
       "executorUrl": "https://connectors-otherwise-cottages-infant.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
