@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T01:11:21.712272Z",
+  "updatedAt": "2026-12-16T22:52:07.295937Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10563,21 +10563,18 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.231.234.17:8765",
+      "lanUrl": "http://26.55.151.16:8765",
       "lanUrls": [
-        "http://26.231.234.17:8765",
-        "http://192.168.8.150:8765",
-        "http://10.227.3.63:8765"
+        "http://26.55.151.16:8765",
+        "http://192.168.4.35:8765"
       ],
       "executorUrls": [
-        "https://downloads-trivia-historical-told.trycloudflare.com",
-        "http://26.231.234.17:8765",
-        "http://192.168.8.150:8765",
-        "http://10.227.3.63:8765"
+        "http://26.55.151.16:8765",
+        "http://192.168.4.35:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-15T11:57:54.672715Z",
+      "updatedAt": "2026-12-16T22:52:07.295937Z",
       "publicUrl": "https://downloads-trivia-historical-told.trycloudflare.com",
       "executorUrl": "https://downloads-trivia-historical-told.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
