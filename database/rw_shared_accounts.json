@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:57:54.672715Z",
+  "updatedAt": "2026-12-16T01:11:21.712272Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3563,6 +3563,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-15T10:17:45.436070Z",
       "updatedAt": "2026-12-15T10:17:45.436096Z"
+    },
+    "celestialbro": {
+      "username": "CelestialBro",
+      "usernameLower": "celestialbro",
+      "passwordSalt": "wlpGKJ0a-nw06z4oyGWY3cFTBiZQUlpP",
+      "passwordHash": "d68a023199492f2f77ab2d32bc643583a88688b20d30319a7af004f56680c75b",
+      "avatarCode": "B280-T19-W23-R11-L2-N29-U31-X5-F92-C0",
+      "collectionId": "",
+      "collectionTitle": "CelestialBro",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-16T01:11:21.712104Z",
+      "updatedAt": "2026-12-16T01:11:21.712126Z"
     }
   },
   "posts": [],
@@ -10451,6 +10464,17 @@
       "username": "owen",
       "avatar_code": "B574-T19-W25-R39-L3-N23-U31-X13-F18-C0",
       "joined_at": "2026-12-15T10:17:45.436070Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "celestialbro": {
+      "username": "CelestialBro",
+      "avatar_code": "B280-T19-W23-R11-L2-N29-U31-X5-F92-C0",
+      "joined_at": "2026-12-16T01:11:21.712104Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
