@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:52:12.686205Z",
+  "updatedAt": "2026-12-17T06:11:09.494335Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10563,19 +10563,18 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.55.151.16:8765",
+      "lanUrl": "http://26.180.241.192:8765",
       "lanUrls": [
-        "http://26.55.151.16:8765",
-        "http://192.168.4.35:8765"
+        "http://26.180.241.192:8765",
+        "http://192.168.1.7:8765"
       ],
       "executorUrls": [
-        "https://campus-mortgage-mumbai-has.trycloudflare.com",
-        "http://26.55.151.16:8765",
-        "http://192.168.4.35:8765"
+        "http://26.180.241.192:8765",
+        "http://192.168.1.7:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-16T22:52:12.686205Z",
+      "updatedAt": "2026-12-17T06:11:09.494335Z",
       "publicUrl": "https://campus-mortgage-mumbai-has.trycloudflare.com",
       "executorUrl": "https://campus-mortgage-mumbai-has.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
