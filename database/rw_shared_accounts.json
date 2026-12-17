@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:57:44.595494Z",
+  "updatedAt": "2026-12-17T15:46:12.805818Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10563,17 +10563,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://10.0.2.15:8765",
+      "lanUrl": "http://10.79.196.153:8765",
       "lanUrls": [
-        "http://10.0.2.15:8765"
+        "http://10.79.196.153:8765"
       ],
       "executorUrls": [
-        "https://township-vincent-msg-johnston.trycloudflare.com",
-        "http://10.0.2.15:8765"
+        "http://10.79.196.153:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-17T09:57:44.595494Z",
+      "updatedAt": "2026-12-17T15:46:12.805818Z",
       "publicUrl": "https://township-vincent-msg-johnston.trycloudflare.com",
       "executorUrl": "https://township-vincent-msg-johnston.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
