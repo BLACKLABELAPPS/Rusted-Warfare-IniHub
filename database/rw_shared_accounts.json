@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:34:52.524515Z",
+  "updatedAt": "2026-12-17T09:56:14.941572Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10568,12 +10568,11 @@
         "http://10.0.2.15:8765"
       ],
       "executorUrls": [
-        "https://daniel-wilderness-platforms-publisher.trycloudflare.com",
         "http://10.0.2.15:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-17T08:34:52.524515Z",
+      "updatedAt": "2026-12-17T09:56:14.941572Z",
       "publicUrl": "https://daniel-wilderness-platforms-publisher.trycloudflare.com",
       "executorUrl": "https://daniel-wilderness-platforms-publisher.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
