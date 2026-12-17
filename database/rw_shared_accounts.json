@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T15:46:12.805818Z",
+  "updatedAt": "2026-12-17T15:46:17.870807Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10568,16 +10568,17 @@
         "http://10.79.196.153:8765"
       ],
       "executorUrls": [
+        "https://writer-facilitate-column-coleman.trycloudflare.com",
         "http://10.79.196.153:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-17T15:46:12.805818Z",
-      "publicUrl": "https://township-vincent-msg-johnston.trycloudflare.com",
-      "executorUrl": "https://township-vincent-msg-johnston.trycloudflare.com",
+      "updatedAt": "2026-12-17T15:46:17.870807Z",
+      "publicUrl": "https://writer-facilitate-column-coleman.trycloudflare.com",
+      "executorUrl": "https://writer-facilitate-column-coleman.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-17T09:57:41.275468Z"
+      "lastSeenAt": "2026-12-17T15:46:17.026757Z"
     }
   },
   "premiumEntitlements": {
