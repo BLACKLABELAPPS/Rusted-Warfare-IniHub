@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:28:13.574407Z",
+  "updatedAt": "2026-12-17T08:33:24.934420Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10563,18 +10563,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.180.241.192:8765",
+      "lanUrl": "http://10.0.2.15:8765",
       "lanUrls": [
-        "http://26.180.241.192:8765",
-        "http://192.168.1.7:8765"
+        "http://10.0.2.15:8765"
       ],
       "executorUrls": [
-        "http://26.180.241.192:8765",
-        "http://192.168.1.7:8765"
+        "http://10.0.2.15:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-17T07:28:13.574407Z",
+      "updatedAt": "2026-12-17T08:33:24.934420Z",
       "publicUrl": "https://api.trycloudflare.com",
       "executorUrl": "https://api.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
