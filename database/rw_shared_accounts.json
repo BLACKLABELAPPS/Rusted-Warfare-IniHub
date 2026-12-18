@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:28:27.363532Z",
+  "updatedAt": "2026-12-18T19:28:33.664590Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -7480,79 +7480,6 @@
       },
       "created_at": "2026-12-09T17:44:54.240323Z",
       "updated_at": "2026-12-09T17:44:54.240323Z"
-    },
-    {
-      "id": "rw-hp7c5nu64s-3m1ei",
-      "name": "проба",
-      "description": "",
-      "owner_username": "Lucifer",
-      "owner_username_lower": "lucifer",
-      "created_by": "Lucifer",
-      "mode": "single",
-      "format": "single_elimination",
-      "status": "finished",
-      "max_participants": 2,
-      "start_date": "2026-12-18",
-      "start_datetime": "2026-12-18T19:26:00.000Z",
-      "start_at": "2026-12-18T19:26:00.000Z",
-      "participants": [
-        {
-          "username": "Lucifer",
-          "username_lower": "lucifer",
-          "avatar_code": "B497-T20-W16-R34-L1-N42-U40-X8-F73-C0",
-          "joined_at": "2026-12-18T19:27:03.955852Z",
-          "tournament_color_code": "C1"
-        }
-      ],
-      "data_json": {
-        "teams": [],
-        "team_colors": {},
-        "players": [
-          {
-            "username": "Lucifer",
-            "player_name": "Lucifer",
-            "is_bot": false,
-            "color_code": "C1",
-            "avatar_code": "B497-T20-W16-R34-L1-N42-U40-X8-F73-C0"
-          },
-          {
-            "username": "Bot#2",
-            "player_name": "",
-            "is_bot": true,
-            "color_code": "C2"
-          }
-        ],
-        "matches": [
-          {
-            "match_id": 1,
-            "round": 1,
-            "slot": 1,
-            "status": "completed",
-            "participants": [
-              {
-                "side": 1,
-                "team_id": "Lucifer",
-                "score": 0,
-                "is_winner": 1
-              },
-              {
-                "side": 2,
-                "team_id": "Bot#2",
-                "score": 0,
-                "is_winner": 0
-              }
-            ],
-            "next_match_id": null,
-            "next_slot": null
-          }
-        ],
-        "meta": {
-          "root_match_id": 1,
-          "next_local_id": 2
-        }
-      },
-      "created_at": "2026-12-18T19:27:03.955852Z",
-      "updated_at": "2026-12-18T19:28:27.363513Z"
     }
   ],
   "tournamentProfiles": {
