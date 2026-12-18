@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:28:33.664590Z",
+  "updatedAt": "2026-12-18T19:28:39.673284Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10553,39 +10553,6 @@
       "profile_code": "C0",
       "created_at": "2026-11-07T14:59:16.601222Z",
       "updated_at": "2026-11-07T14:59:16.601222Z"
-    },
-    {
-      "id": "team-hp7c4wrh9s-u74",
-      "name": "баба",
-      "owner_username": "Lucifer",
-      "owner_username_lower": "lucifer",
-      "owner_user_id": "Lucifer",
-      "members": [
-        "Lucifer",
-        "Bot#2"
-      ],
-      "member_slots": [
-        {
-          "name": "Lucifer",
-          "player_name": "Lucifer",
-          "slot_code": "c1",
-          "is_bot": false,
-          "color_code": "C1",
-          "avatar_code": "B497-T20-W16-R34-L1-N42-U40-X8-F73-C0"
-        },
-        {
-          "name": "Bot#2",
-          "player_name": "",
-          "slot_code": "c2",
-          "is_bot": true,
-          "color_code": "C2",
-          "avatar_code": ""
-        }
-      ],
-      "members_count": 2,
-      "profile_code": "C0",
-      "created_at": "2026-12-18T19:26:18.480688Z",
-      "updated_at": "2026-12-18T19:26:18.480688Z"
     }
   ],
   "publishJobs": [
