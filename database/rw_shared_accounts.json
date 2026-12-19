@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:02:49.259336Z",
+  "updatedAt": "2026-12-19T15:08:31.566683Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10600,19 +10600,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.109.231.250:8765",
+      "lanUrl": "http://10.36.217.215:8765",
       "lanUrls": [
-        "http://26.109.231.250:8765",
-        "http://192.168.0.138:8765"
+        "http://10.36.217.215:8765"
       ],
       "executorUrls": [
-        "https://mortality-karl-employed-cow.trycloudflare.com",
-        "http://26.109.231.250:8765",
-        "http://192.168.0.138:8765"
+        "http://10.36.217.215:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-19T14:02:49.259336Z",
+      "updatedAt": "2026-12-19T15:08:31.566683Z",
       "publicUrl": "https://mortality-karl-employed-cow.trycloudflare.com",
       "executorUrl": "https://mortality-karl-employed-cow.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
