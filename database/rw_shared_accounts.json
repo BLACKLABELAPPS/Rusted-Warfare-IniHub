@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:28:39.673284Z",
+  "updatedAt": "2026-12-19T14:02:45.433668Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10600,17 +10600,18 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://10.79.196.153:8765",
+      "lanUrl": "http://26.109.231.250:8765",
       "lanUrls": [
-        "http://10.79.196.153:8765"
+        "http://26.109.231.250:8765",
+        "http://192.168.0.138:8765"
       ],
       "executorUrls": [
-        "https://writer-facilitate-column-coleman.trycloudflare.com",
-        "http://10.79.196.153:8765"
+        "http://26.109.231.250:8765",
+        "http://192.168.0.138:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-17T15:46:17.870807Z",
+      "updatedAt": "2026-12-19T14:02:45.433668Z",
       "publicUrl": "https://writer-facilitate-column-coleman.trycloudflare.com",
       "executorUrl": "https://writer-facilitate-column-coleman.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
