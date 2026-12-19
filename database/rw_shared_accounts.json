@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:43:54.738554Z",
+  "updatedAt": "2026-12-19T21:43:57.807694Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10629,16 +10629,17 @@
         "http://10.36.217.215:8765"
       ],
       "executorUrls": [
+        "https://formatting-incl-lets-catalogue.trycloudflare.com",
         "http://10.36.217.215:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-19T21:43:54.738554Z",
-      "publicUrl": "https://newer-run-comp-calendar.trycloudflare.com",
-      "executorUrl": "https://newer-run-comp-calendar.trycloudflare.com",
+      "updatedAt": "2026-12-19T21:43:57.807694Z",
+      "publicUrl": "https://formatting-incl-lets-catalogue.trycloudflare.com",
+      "executorUrl": "https://formatting-incl-lets-catalogue.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-19T15:08:57.580430Z"
+      "lastSeenAt": "2026-12-19T21:43:56.696365Z"
     }
   },
   "premiumEntitlements": {
