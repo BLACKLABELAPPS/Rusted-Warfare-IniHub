@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:59:45.211672Z",
+  "updatedAt": "2026-12-20T11:16:26.214267Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10630,13 +10630,12 @@
         "http://192.168.228.162:8765"
       ],
       "executorUrls": [
-        "https://demographic-frozen-til-wars.trycloudflare.com",
         "http://26.25.253.14:8765",
         "http://192.168.228.162:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-20T10:59:45.211672Z",
+      "updatedAt": "2026-12-20T11:16:26.214267Z",
       "publicUrl": "https://demographic-frozen-til-wars.trycloudflare.com",
       "executorUrl": "https://demographic-frozen-til-wars.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
