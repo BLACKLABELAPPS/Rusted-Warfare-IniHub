@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:16:26.214267Z",
+  "updatedAt": "2026-12-20T11:16:32.258932Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10630,17 +10630,18 @@
         "http://192.168.228.162:8765"
       ],
       "executorUrls": [
+        "https://lafayette-vector-refresh-academy.trycloudflare.com",
         "http://26.25.253.14:8765",
         "http://192.168.228.162:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-20T11:16:26.214267Z",
-      "publicUrl": "https://demographic-frozen-til-wars.trycloudflare.com",
-      "executorUrl": "https://demographic-frozen-til-wars.trycloudflare.com",
+      "updatedAt": "2026-12-20T11:16:32.258932Z",
+      "publicUrl": "https://lafayette-vector-refresh-academy.trycloudflare.com",
+      "executorUrl": "https://lafayette-vector-refresh-academy.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-20T10:59:44.355908Z"
+      "lastSeenAt": "2026-12-20T11:16:31.140670Z"
     }
   },
   "premiumEntitlements": {
