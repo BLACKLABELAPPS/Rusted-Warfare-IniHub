@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:18:14.413309Z",
+  "updatedAt": "2026-12-20T10:58:50.089720Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10624,17 +10624,18 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://192.168.0.139:8765",
+      "lanUrl": "http://26.25.253.14:8765",
       "lanUrls": [
-        "http://192.168.0.139:8765"
+        "http://26.25.253.14:8765",
+        "http://192.168.228.162:8765"
       ],
       "executorUrls": [
-        "https://prozac-gba-formatting-console.trycloudflare.com",
-        "http://192.168.0.139:8765"
+        "http://26.25.253.14:8765",
+        "http://192.168.228.162:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-20T03:18:14.413309Z",
+      "updatedAt": "2026-12-20T10:58:50.089720Z",
       "publicUrl": "https://prozac-gba-formatting-console.trycloudflare.com",
       "executorUrl": "https://prozac-gba-formatting-console.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
