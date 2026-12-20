@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:02:42.003502Z",
+  "updatedAt": "2026-12-20T03:15:27.850972Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10629,12 +10629,11 @@
         "http://192.168.0.139:8765"
       ],
       "executorUrls": [
-        "https://model-parish-accomplish-members.trycloudflare.com",
         "http://192.168.0.139:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-20T03:02:42.003502Z",
+      "updatedAt": "2026-12-20T03:15:27.850972Z",
       "publicUrl": "https://model-parish-accomplish-members.trycloudflare.com",
       "executorUrl": "https://model-parish-accomplish-members.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
