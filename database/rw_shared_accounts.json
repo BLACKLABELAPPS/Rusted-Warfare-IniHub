@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T03:15:30.554029Z",
+  "updatedAt": "2026-12-20T03:18:11.753849Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10629,12 +10629,11 @@
         "http://192.168.0.139:8765"
       ],
       "executorUrls": [
-        "https://symbols-vacation-cliff-champions.trycloudflare.com",
         "http://192.168.0.139:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-20T03:15:30.554029Z",
+      "updatedAt": "2026-12-20T03:18:11.753849Z",
       "publicUrl": "https://symbols-vacation-cliff-champions.trycloudflare.com",
       "executorUrl": "https://symbols-vacation-cliff-champions.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
