@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T01:25:19.763513Z",
+  "updatedAt": "2026-12-22T01:25:57.045199Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10630,17 +10630,18 @@
         "http://10.214.136.60:8765"
       ],
       "executorUrls": [
+        "https://carroll-seminars-empirical-bare.trycloudflare.com",
         "http://26.52.186.76:8765",
         "http://10.214.136.60:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-22T01:25:19.763513Z",
-      "publicUrl": "https://lafayette-vector-refresh-academy.trycloudflare.com",
-      "executorUrl": "https://lafayette-vector-refresh-academy.trycloudflare.com",
+      "updatedAt": "2026-12-22T01:25:57.045199Z",
+      "publicUrl": "https://carroll-seminars-empirical-bare.trycloudflare.com",
+      "executorUrl": "https://carroll-seminars-empirical-bare.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-20T11:16:31.140670Z"
+      "lastSeenAt": "2026-12-22T01:25:55.374618Z"
     }
   },
   "premiumEntitlements": {
