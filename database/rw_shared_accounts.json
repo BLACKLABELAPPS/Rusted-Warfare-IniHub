@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T12:34:00.777596Z",
+  "updatedAt": "2026-12-23T12:55:34.284039Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10691,13 +10691,12 @@
         "http://10.43.26.232:8765"
       ],
       "executorUrls": [
-        "https://advertiser-anchor-knitting-adopted.trycloudflare.com",
         "http://26.52.186.76:8765",
         "http://10.43.26.232:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T12:34:00.777596Z",
+      "updatedAt": "2026-12-23T12:55:34.284039Z",
       "publicUrl": "https://advertiser-anchor-knitting-adopted.trycloudflare.com",
       "executorUrl": "https://advertiser-anchor-knitting-adopted.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
