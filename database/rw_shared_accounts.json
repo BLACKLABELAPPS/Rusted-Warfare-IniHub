@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T12:55:42.280701Z",
+  "updatedAt": "2026-12-23T13:20:40.368761Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10691,13 +10691,12 @@
         "http://10.43.26.232:8765"
       ],
       "executorUrls": [
-        "https://prepaid-edition-printable-hotel.trycloudflare.com",
         "http://26.52.186.76:8765",
         "http://10.43.26.232:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T12:55:42.280701Z",
+      "updatedAt": "2026-12-23T13:20:40.368761Z",
       "publicUrl": "https://prepaid-edition-printable-hotel.trycloudflare.com",
       "executorUrl": "https://prepaid-edition-printable-hotel.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
