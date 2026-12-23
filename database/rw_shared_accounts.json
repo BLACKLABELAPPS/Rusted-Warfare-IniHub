@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:20:47.307875Z",
+  "updatedAt": "2026-12-23T14:40:15.866486Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10685,19 +10685,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.52.186.76:8765",
+      "lanUrl": "http://10.190.146.32:8765",
       "lanUrls": [
-        "http://26.52.186.76:8765",
-        "http://10.43.26.232:8765"
+        "http://10.190.146.32:8765"
       ],
       "executorUrls": [
-        "https://assured-barcelona-visibility-settle.trycloudflare.com",
-        "http://26.52.186.76:8765",
-        "http://10.43.26.232:8765"
+        "http://10.190.146.32:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T13:20:47.307875Z",
+      "updatedAt": "2026-12-23T14:40:15.866486Z",
       "publicUrl": "https://assured-barcelona-visibility-settle.trycloudflare.com",
       "executorUrl": "https://assured-barcelona-visibility-settle.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
