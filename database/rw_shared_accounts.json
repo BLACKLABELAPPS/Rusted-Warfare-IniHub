@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T02:56:56.031444Z",
+  "updatedAt": "2026-12-23T10:01:39.130662Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10685,19 +10685,16 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://192.168.1.35:8765",
+      "lanUrl": "http://192.168.1.194:8765",
       "lanUrls": [
-        "http://192.168.1.35:8765",
-        "http://192.168.1.36:8765"
+        "http://192.168.1.194:8765"
       ],
       "executorUrls": [
-        "https://lesson-treat-instructors-detective.trycloudflare.com",
-        "http://192.168.1.35:8765",
-        "http://192.168.1.36:8765"
+        "http://192.168.1.194:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-22T05:45:49.115846Z",
+      "updatedAt": "2026-12-23T10:01:39.130662Z",
       "publicUrl": "https://lesson-treat-instructors-detective.trycloudflare.com",
       "executorUrl": "https://lesson-treat-instructors-detective.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
