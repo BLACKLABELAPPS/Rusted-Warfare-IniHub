@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:01:39.130662Z",
+  "updatedAt": "2026-12-23T10:05:49.901408Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10690,16 +10690,17 @@
         "http://192.168.1.194:8765"
       ],
       "executorUrls": [
+        "https://imported-presenting-pressed-stick.trycloudflare.com",
         "http://192.168.1.194:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T10:01:39.130662Z",
-      "publicUrl": "https://lesson-treat-instructors-detective.trycloudflare.com",
-      "executorUrl": "https://lesson-treat-instructors-detective.trycloudflare.com",
+      "updatedAt": "2026-12-23T10:05:49.901408Z",
+      "publicUrl": "https://imported-presenting-pressed-stick.trycloudflare.com",
+      "executorUrl": "https://imported-presenting-pressed-stick.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-22T05:45:47.358719Z"
+      "lastSeenAt": "2026-12-23T10:05:44.408655Z"
     }
   },
   "premiumEntitlements": {
