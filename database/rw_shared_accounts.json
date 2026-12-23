@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T20:47:43.472161Z",
+  "updatedAt": "2026-12-23T02:56:56.031444Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3615,6 +3615,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-22T20:31:57.452656Z",
       "updatedAt": "2026-12-22T20:31:57.452665Z"
+    },
+    "wos": {
+      "username": "wos",
+      "usernameLower": "wos",
+      "passwordSalt": "kbc1uNlsEfUAYtOCDa-Z9MigavDD73Yr",
+      "passwordHash": "9b94e1b5a84b133ffbcce28c8e8e549dd9cd038225fa7bd680529994aee8ca8a",
+      "avatarCode": "B858-T1-W11-R13-L1-N49-U49-X15-F86-C0",
+      "collectionId": "",
+      "collectionTitle": "wos",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-23T02:56:56.031199Z",
+      "updatedAt": "2026-12-23T02:56:56.031214Z"
     }
   },
   "posts": [],
@@ -10573,6 +10586,17 @@
       "username": "Senorian",
       "avatar_code": "B402-T49-W5-R7-L0-N43-U43-X9-F30-C0",
       "joined_at": "2026-12-22T20:31:57.452656Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "wos": {
+      "username": "wos",
+      "avatar_code": "B858-T1-W11-R13-L1-N49-U49-X15-F86-C0",
+      "joined_at": "2026-12-23T02:56:56.031199Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
