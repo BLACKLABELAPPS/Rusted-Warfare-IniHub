@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:14:59.171776Z",
+  "updatedAt": "2026-12-23T17:15:50.063074Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10690,16 +10690,17 @@
         "http://192.168.0.172:8765"
       ],
       "executorUrls": [
+        "https://leads-remedies-towards-casa.trycloudflare.com",
         "http://192.168.0.172:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T17:14:59.171776Z",
-      "publicUrl": "https://assured-barcelona-visibility-settle.trycloudflare.com",
-      "executorUrl": "https://assured-barcelona-visibility-settle.trycloudflare.com",
+      "updatedAt": "2026-12-23T17:15:50.063074Z",
+      "publicUrl": "https://leads-remedies-towards-casa.trycloudflare.com",
+      "executorUrl": "https://leads-remedies-towards-casa.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-23T13:20:46.368643Z"
+      "lastSeenAt": "2026-12-23T17:15:45.816860Z"
     }
   },
   "premiumEntitlements": {
