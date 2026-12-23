@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:05:49.901408Z",
+  "updatedAt": "2026-12-23T10:10:39.406840Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10690,12 +10690,11 @@
         "http://192.168.1.194:8765"
       ],
       "executorUrls": [
-        "https://imported-presenting-pressed-stick.trycloudflare.com",
         "http://192.168.1.194:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T10:05:49.901408Z",
+      "updatedAt": "2026-12-23T10:10:39.406840Z",
       "publicUrl": "https://imported-presenting-pressed-stick.trycloudflare.com",
       "executorUrl": "https://imported-presenting-pressed-stick.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
