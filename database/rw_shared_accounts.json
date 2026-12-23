@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T10:15:07.211722Z",
+  "updatedAt": "2026-12-23T10:15:19.375980Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10690,16 +10690,17 @@
         "http://192.168.1.194:8765"
       ],
       "executorUrls": [
+        "https://chambers-since-broadcast-fiber.trycloudflare.com",
         "http://192.168.1.194:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T10:15:07.211722Z",
-      "publicUrl": "https://flower-poem-sphere-recordings.trycloudflare.com",
-      "executorUrl": "https://flower-poem-sphere-recordings.trycloudflare.com",
+      "updatedAt": "2026-12-23T10:15:19.375980Z",
+      "publicUrl": "https://chambers-since-broadcast-fiber.trycloudflare.com",
+      "executorUrl": "https://chambers-since-broadcast-fiber.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-23T10:10:40.856713Z"
+      "lastSeenAt": "2026-12-23T10:15:17.628777Z"
     }
   },
   "premiumEntitlements": {
