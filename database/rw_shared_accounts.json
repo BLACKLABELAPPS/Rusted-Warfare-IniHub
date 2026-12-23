@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T12:33:52.480855Z",
+  "updatedAt": "2026-12-23T12:34:00.777596Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10691,17 +10691,18 @@
         "http://10.43.26.232:8765"
       ],
       "executorUrls": [
+        "https://advertiser-anchor-knitting-adopted.trycloudflare.com",
         "http://26.52.186.76:8765",
         "http://10.43.26.232:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-23T12:33:52.480855Z",
-      "publicUrl": "https://chambers-since-broadcast-fiber.trycloudflare.com",
-      "executorUrl": "https://chambers-since-broadcast-fiber.trycloudflare.com",
+      "updatedAt": "2026-12-23T12:34:00.777596Z",
+      "publicUrl": "https://advertiser-anchor-knitting-adopted.trycloudflare.com",
+      "executorUrl": "https://advertiser-anchor-knitting-adopted.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-23T10:15:17.628777Z"
+      "lastSeenAt": "2026-12-23T12:33:59.902271Z"
     }
   },
   "premiumEntitlements": {
