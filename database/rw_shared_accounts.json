@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:15:50.063074Z",
+  "updatedAt": "2026-12-25T03:49:49.901850Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3628,6 +3628,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-23T02:56:56.031199Z",
       "updatedAt": "2026-12-23T02:56:56.031214Z"
+    },
+    "yeahyeahyeah69": {
+      "username": "yeahyeahyeah69",
+      "usernameLower": "yeahyeahyeah69",
+      "passwordSalt": "TginZtdsVFBGKTsTYVEtpQWR_Q71dbGj",
+      "passwordHash": "a94a35f224fc07d8c6656ccdec74865c2f3ad046b2fc30bdb782c52583b2b92d",
+      "avatarCode": "B817-T8-W8-R22-L4-N16-U10-X32-F25-C0",
+      "collectionId": "",
+      "collectionTitle": "yeahyeahyeah69",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-25T03:49:49.901727Z",
+      "updatedAt": "2026-12-25T03:49:49.901738Z"
     }
   },
   "posts": [],
@@ -10597,6 +10610,17 @@
       "username": "wos",
       "avatar_code": "B858-T1-W11-R13-L1-N49-U49-X15-F86-C0",
       "joined_at": "2026-12-23T02:56:56.031199Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "yeahyeahyeah69": {
+      "username": "yeahyeahyeah69",
+      "avatar_code": "B817-T8-W8-R22-L4-N16-U10-X32-F25-C0",
+      "joined_at": "2026-12-25T03:49:49.901727Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
