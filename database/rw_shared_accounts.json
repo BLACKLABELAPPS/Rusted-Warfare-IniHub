@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T22:18:18.521860Z",
+  "updatedAt": "2026-12-26T09:46:51.277904Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3654,6 +3654,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-25T07:24:17.427721Z",
       "updatedAt": "2026-12-25T07:24:17.427732Z"
+    },
+    "patrik": {
+      "username": "patrik",
+      "usernameLower": "patrik",
+      "passwordSalt": "gRe6MpNBpubqP2y5AkgAaTklSsdfiqN4",
+      "passwordHash": "b247e503396474227a128f3d81320cb7319e43bbdd880fbf2d9abca8e38e8596",
+      "avatarCode": "B362-T5-W11-R45-L2-N35-U35-X1-F22-C0",
+      "collectionId": "",
+      "collectionTitle": "patrik",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-26T09:46:51.277577Z",
+      "updatedAt": "2026-12-26T09:46:51.277613Z"
     }
   },
   "posts": [],
@@ -10645,6 +10658,17 @@
       "username": "siawash90",
       "avatar_code": "B540-T19-W31-R45-L3-N19-U7-X17-F64-C0",
       "joined_at": "2026-12-25T07:24:17.427721Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "patrik": {
+      "username": "patrik",
+      "avatar_code": "B362-T5-W11-R45-L2-N35-U35-X1-F22-C0",
+      "joined_at": "2026-12-26T09:46:51.277577Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
