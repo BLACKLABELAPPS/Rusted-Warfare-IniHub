@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:12:00.226441Z",
+  "updatedAt": "2026-12-27T17:22:09.648669Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10762,12 +10762,11 @@
         "http://192.168.85.226:8765"
       ],
       "executorUrls": [
-        "https://meditation-punch-donation-clinical.trycloudflare.com",
         "http://192.168.85.226:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-27T17:12:00.226441Z",
+      "updatedAt": "2026-12-27T17:22:09.648669Z",
       "publicUrl": "https://meditation-punch-donation-clinical.trycloudflare.com",
       "executorUrl": "https://meditation-punch-donation-clinical.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
