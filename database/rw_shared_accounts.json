@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T13:26:34.997352Z",
+  "updatedAt": "2026-12-27T14:17:56.805054Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10757,18 +10757,18 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://26.157.84.31:8765",
+      "lanUrl": "http://192.168.137.1:8765",
       "lanUrls": [
-        "http://26.157.84.31:8765",
-        "http://192.168.0.103:8765"
+        "http://192.168.137.1:8765",
+        "http://192.168.43.71:8765"
       ],
       "executorUrls": [
-        "http://26.157.84.31:8765",
-        "http://192.168.0.103:8765"
+        "http://192.168.137.1:8765",
+        "http://192.168.43.71:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-26T13:26:34.997352Z",
+      "updatedAt": "2026-12-27T14:17:56.805054Z",
       "publicUrl": "https://leads-remedies-towards-casa.trycloudflare.com",
       "executorUrl": "https://leads-remedies-towards-casa.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
