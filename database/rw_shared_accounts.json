@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:52:35.628585Z",
+  "updatedAt": "2026-12-27T14:52:57.781125Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10762,16 +10762,17 @@
         "http://192.168.1.6:8765"
       ],
       "executorUrls": [
+        "https://leaf-lane-citizen-choir.trycloudflare.com",
         "http://192.168.1.6:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-27T14:52:35.628585Z",
-      "publicUrl": "https://distant-preparing-prostate-vote.trycloudflare.com",
-      "executorUrl": "https://distant-preparing-prostate-vote.trycloudflare.com",
+      "updatedAt": "2026-12-27T14:52:57.781125Z",
+      "publicUrl": "https://leaf-lane-citizen-choir.trycloudflare.com",
+      "executorUrl": "https://leaf-lane-citizen-choir.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-27T14:18:55.485106Z"
+      "lastSeenAt": "2026-12-27T14:52:56.487539Z"
     }
   },
   "premiumEntitlements": {
