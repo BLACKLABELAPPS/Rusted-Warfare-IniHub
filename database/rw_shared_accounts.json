@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T17:24:30.316248Z",
+  "updatedAt": "2026-12-27T17:24:37.044174Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10762,16 +10762,17 @@
         "http://192.168.85.226:8765"
       ],
       "executorUrls": [
+        "https://counsel-leads-citation-testimony.trycloudflare.com",
         "http://192.168.85.226:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-27T17:24:30.316248Z",
-      "publicUrl": "https://meditation-punch-donation-clinical.trycloudflare.com",
-      "executorUrl": "https://meditation-punch-donation-clinical.trycloudflare.com",
+      "updatedAt": "2026-12-27T17:24:37.044174Z",
+      "publicUrl": "https://counsel-leads-citation-testimony.trycloudflare.com",
+      "executorUrl": "https://counsel-leads-citation-testimony.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-27T17:11:58.875775Z"
+      "lastSeenAt": "2026-12-27T17:24:35.753628Z"
     }
   },
   "premiumEntitlements": {
