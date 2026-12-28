@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T18:29:56.474767Z",
+  "updatedAt": "2026-12-28T18:30:28.721998Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10763,17 +10763,18 @@
         "http://192.168.0.100:8765"
       ],
       "executorUrls": [
+        "https://nancy-road-efficiency-decimal.trycloudflare.com",
         "http://10.33.0.2:8765",
         "http://192.168.0.100:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-28T18:29:56.474767Z",
-      "publicUrl": "https://counsel-leads-citation-testimony.trycloudflare.com",
-      "executorUrl": "https://counsel-leads-citation-testimony.trycloudflare.com",
+      "updatedAt": "2026-12-28T18:30:28.721998Z",
+      "publicUrl": "https://nancy-road-efficiency-decimal.trycloudflare.com",
+      "executorUrl": "https://nancy-road-efficiency-decimal.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-27T17:24:35.753628Z"
+      "lastSeenAt": "2026-12-28T18:30:26.988305Z"
     }
   },
   "premiumEntitlements": {
