@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T21:39:28.962754Z",
+  "updatedAt": "2026-12-29T01:51:46.067677Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3680,6 +3680,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-28T21:39:28.962687Z",
       "updatedAt": "2026-12-28T21:39:28.962696Z"
+    },
+    "rasik": {
+      "username": "RASIK",
+      "usernameLower": "rasik",
+      "passwordSalt": "1kZQCyKRCOrrJFtma2LaMP2uubk0GMll",
+      "passwordHash": "6540e2454d94965a81414b4c165e7a087856e53e5cc4f2bf7bced59cff2e385a",
+      "avatarCode": "B619-T8-W18-R4-L3-N4-U26-X16-F91-C0",
+      "collectionId": "",
+      "collectionTitle": "RASIK",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-29T01:51:46.065964Z",
+      "updatedAt": "2026-12-29T01:51:46.067259Z"
     }
   },
   "posts": [],
@@ -10693,6 +10706,17 @@
       "username": "Caseythings",
       "avatar_code": "B667-T32-W26-R8-L0-N20-U16-X6-F39-C0",
       "joined_at": "2026-12-28T21:39:28.962687Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "rasik": {
+      "username": "RASIK",
+      "avatar_code": "B619-T8-W18-R4-L3-N4-U26-X16-F91-C0",
+      "joined_at": "2026-12-29T01:51:46.065964Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
