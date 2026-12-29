@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T11:54:53.353211Z",
+  "updatedAt": "2026-12-29T15:42:31.590252Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10811,13 +10811,12 @@
         "http://192.168.0.100:8765"
       ],
       "executorUrls": [
-        "https://ethics-trackbacks-milwaukee-rochester.trycloudflare.com",
         "http://10.33.0.2:8765",
         "http://192.168.0.100:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-29T11:54:53.353211Z",
+      "updatedAt": "2026-12-29T15:42:31.590252Z",
       "publicUrl": "https://ethics-trackbacks-milwaukee-rochester.trycloudflare.com",
       "executorUrl": "https://ethics-trackbacks-milwaukee-rochester.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
