@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T11:53:29.587481Z",
+  "updatedAt": "2026-12-29T11:53:34.802886Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10811,17 +10811,18 @@
         "http://192.168.0.100:8765"
       ],
       "executorUrls": [
+        "https://beast-defined-effort-eric.trycloudflare.com",
         "http://10.33.0.2:8765",
         "http://192.168.0.100:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-29T11:53:29.587481Z",
-      "publicUrl": "https://nancy-road-efficiency-decimal.trycloudflare.com",
-      "executorUrl": "https://nancy-road-efficiency-decimal.trycloudflare.com",
+      "updatedAt": "2026-12-29T11:53:34.802886Z",
+      "publicUrl": "https://beast-defined-effort-eric.trycloudflare.com",
+      "executorUrl": "https://beast-defined-effort-eric.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-28T18:30:26.988305Z"
+      "lastSeenAt": "2026-12-29T11:53:34.035456Z"
     }
   },
   "premiumEntitlements": {
