@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T11:53:34.802886Z",
+  "updatedAt": "2026-12-29T11:54:50.009632Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10811,13 +10811,12 @@
         "http://192.168.0.100:8765"
       ],
       "executorUrls": [
-        "https://beast-defined-effort-eric.trycloudflare.com",
         "http://10.33.0.2:8765",
         "http://192.168.0.100:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-29T11:53:34.802886Z",
+      "updatedAt": "2026-12-29T11:54:50.009632Z",
       "publicUrl": "https://beast-defined-effort-eric.trycloudflare.com",
       "executorUrl": "https://beast-defined-effort-eric.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
