@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T12:21:09.210974Z",
+  "updatedAt": "2026-12-30T14:23:23.749964Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10853,19 +10853,18 @@
       "implementation": "dart-shelf",
       "role": "executor",
       "localUrl": "http://127.0.0.1:8765",
-      "lanUrl": "http://10.33.0.2:8765",
+      "lanUrl": "http://192.168.137.1:8765",
       "lanUrls": [
-        "http://10.33.0.2:8765",
-        "http://192.168.0.100:8765"
+        "http://192.168.137.1:8765",
+        "http://192.168.43.71:8765"
       ],
       "executorUrls": [
-        "https://look-household-pete-kings.trycloudflare.com",
-        "http://10.33.0.2:8765",
-        "http://192.168.0.100:8765"
+        "http://192.168.137.1:8765",
+        "http://192.168.43.71:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-29T19:39:06.753985Z",
+      "updatedAt": "2026-12-30T14:23:23.749964Z",
       "publicUrl": "https://look-household-pete-kings.trycloudflare.com",
       "executorUrl": "https://look-household-pete-kings.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
