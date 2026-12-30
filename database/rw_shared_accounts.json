@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:15:20.292134Z",
+  "updatedAt": "2026-12-30T16:15:23.548140Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10859,17 +10859,18 @@
         "http://192.168.43.71:8765"
       ],
       "executorUrls": [
+        "https://curious-sims-programming-logs.trycloudflare.com",
         "http://192.168.137.1:8765",
         "http://192.168.43.71:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-30T16:15:20.292134Z",
-      "publicUrl": "https://sustainability-notification-reel-attributes.trycloudflare.com",
-      "executorUrl": "https://sustainability-notification-reel-attributes.trycloudflare.com",
+      "updatedAt": "2026-12-30T16:15:23.548140Z",
+      "publicUrl": "https://curious-sims-programming-logs.trycloudflare.com",
+      "executorUrl": "https://curious-sims-programming-logs.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-30T14:23:25.251501Z"
+      "lastSeenAt": "2026-12-30T16:15:22.400265Z"
     }
   },
   "premiumEntitlements": {
