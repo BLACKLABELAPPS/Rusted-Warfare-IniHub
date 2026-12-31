@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T19:30:36.198216Z",
+  "updatedAt": "2026-12-31T04:21:31.919168Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3719,6 +3719,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2026-12-30T12:21:09.210762Z",
       "updatedAt": "2026-12-30T12:21:09.210777Z"
+    },
+    "you": {
+      "username": "you",
+      "usernameLower": "you",
+      "passwordSalt": "m9levexe9GoJ5xOH_I2_7wykKUJYrCoZ",
+      "passwordHash": "a7ad39fdafbd9b4e2b5641fe6308514bc4c28991937915d5c773f0515423ebc9",
+      "avatarCode": "B110-T17-W25-R5-L1-N27-U27-X7-F22-C0",
+      "collectionId": "",
+      "collectionTitle": "you",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2026-12-31T04:21:31.919042Z",
+      "updatedAt": "2026-12-31T04:21:31.919054Z"
     }
   },
   "posts": [],
@@ -10765,6 +10778,17 @@
       "username": "YAMATO",
       "avatar_code": "B246-T41-W47-R11-L1-N49-U49-X35-F22-C0",
       "joined_at": "2026-12-30T12:21:09.210762Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "you": {
+      "username": "you",
+      "avatar_code": "B110-T17-W25-R5-L1-N27-U27-X7-F22-C0",
+      "joined_at": "2026-12-31T04:21:31.919042Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
