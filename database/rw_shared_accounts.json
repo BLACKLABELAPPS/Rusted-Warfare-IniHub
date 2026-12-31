@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T04:21:31.919168Z",
+  "updatedAt": "2026-12-31T13:21:54.869168Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10888,7 +10888,7 @@
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2026-12-30T19:30:36.198216Z",
+      "updatedAt": "2026-12-31T13:21:54.869168Z",
       "publicUrl": "https://api.trycloudflare.com",
       "executorUrl": "https://api.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
