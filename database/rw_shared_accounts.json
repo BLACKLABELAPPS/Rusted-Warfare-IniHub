@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T16:11:29.505739Z",
+  "updatedAt": "2027-01-02T16:11:35.417685Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -10955,17 +10955,18 @@
         "http://192.168.0.104:8765"
       ],
       "executorUrls": [
+        "https://signals-represent-venture-staff.trycloudflare.com",
         "http://10.33.0.2:8765",
         "http://192.168.0.104:8765"
       ],
       "platform": "windows",
       "online": true,
-      "updatedAt": "2027-01-02T16:11:29.505739Z",
-      "publicUrl": "https://baptist-today-journal-courier.trycloudflare.com",
-      "executorUrl": "https://baptist-today-journal-courier.trycloudflare.com",
+      "updatedAt": "2027-01-02T16:11:35.417685Z",
+      "publicUrl": "https://signals-represent-venture-staff.trycloudflare.com",
+      "executorUrl": "https://signals-represent-venture-staff.trycloudflare.com",
       "tunnelMode": "quick-tunnel",
       "cachedSteamAccounts": true,
-      "lastSeenAt": "2026-12-31T13:21:58.114575Z"
+      "lastSeenAt": "2027-01-02T16:11:33.724233Z"
     }
   },
   "premiumEntitlements": {
