@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T06:54:16.151583Z",
+  "updatedAt": "2027-01-02T14:56:16.019744Z",
   "accounts": {
     "reikrts": {
       "username": "ReikRtS",
@@ -3758,6 +3758,19 @@
       "defaultVisibility": "0",
       "joinedAt": "2027-01-02T06:54:16.151307Z",
       "updatedAt": "2027-01-02T06:54:16.151539Z"
+    },
+    "david": {
+      "username": "david",
+      "usernameLower": "david",
+      "passwordSalt": "BsTetJVxUWNpMlObKN9nAaiWmGnoCCKf",
+      "passwordHash": "c60abe101dd548c6adffc02bbc84f436c4fd20d020420dcc296d80ecf85918b4",
+      "avatarCode": "B459-T10-W4-R44-L2-N34-U30-X20-F39-C0",
+      "collectionId": "",
+      "collectionTitle": "david",
+      "defaultPublishedFileId": "",
+      "defaultVisibility": "0",
+      "joinedAt": "2027-01-02T14:56:16.019540Z",
+      "updatedAt": "2027-01-02T14:56:16.019565Z"
     }
   },
   "posts": [],
@@ -10837,6 +10850,17 @@
       "username": "cody",
       "avatar_code": "B658-T1-W7-R23-L3-N9-U17-X11-F50-C0",
       "joined_at": "2027-01-02T06:54:16.151307Z",
+      "wins": 0,
+      "participations": 0,
+      "wins_single": 0,
+      "wins_team": 0,
+      "participations_single": 0,
+      "participations_team": 0
+    },
+    "david": {
+      "username": "david",
+      "avatar_code": "B459-T10-W4-R44-L2-N34-U30-X20-F39-C0",
+      "joined_at": "2027-01-02T14:56:16.019540Z",
       "wins": 0,
       "participations": 0,
       "wins_single": 0,
